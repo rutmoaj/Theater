@@ -1,5 +1,7 @@
 # Theater booking
 
+A simple web application resembling a theater seat booking system, built with Spring Boot, Kotlin, Thymeleaf and Spring Data JPA with a filebased H2-database.
+
 ## Tools
 
 - Java 21
@@ -12,9 +14,9 @@
 
 1. Clone and move into the repo 
 
-`git clone repo`
+`git clone [repo](https://github.com/rutmoaj/Theater.git)`
 
-`cd repo`
+`cd [repo](https://github.com/rutmoaj/Theater.git)`
 
 2. Build and start application
 
