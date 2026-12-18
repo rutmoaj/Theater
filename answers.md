@@ -50,7 +50,7 @@ bean.result = if (selectedSeat == null) {
 ## 2. Kotlin jämfört med Java
 ### a. Vilka fördelar kan Kotlin erbjuda jämfört med Java när man utvecklar en Spring Boot-applikation?  Beskriv minst tre fördelar och ge exempel på hur de kan användas i projektet.
 
-En stor skillnad mellan kotlin och java är att kotlin har mer koncis kod, och kräver inte lika mycket kod. Et exempel 
+En stor skillnad mellan kotlin och java är att kotlin har mer koncis kod, och kräver inte lika mycket kod. Ett exempel 
 som visar detta tydligt är om vi kollar på Seat-klassen i projektet:
 
 ```kotlin
@@ -214,12 +214,9 @@ val result = thing?.uppercase() ?: "no value"
 println(result)
 ```
 
-Till sist finns det nåt som hete non-null asserted opperator !! vilket vi kan använda när vi vill understryka för 
-kotlin att ett värde inte är null - då behövs ingen null-hantering. Risken med operatorn är att ifall värdet verkligen 
+Till sist finns det nåt som heter non-null asserted operator !! vilket vi kan använda när vi vill understryka för 
+kotlin att ett värde inte är null - då behövs ingen null-hantering. Risken med operatorn är ifall värdet verkligen 
 är null vid körning kommer undantag kastas.
-
-?. (safe call), ?: (Elvis) och !! (kastar undantag)
-
 
 ## 3. Skapa initial data
 ### Vad gör funktionen createInitialData() i MainController?
